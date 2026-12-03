@@ -147,25 +147,19 @@
 5	79	785	53	794	1	Teleporter	Stygian Dragon Lair 3 (T2)
 5	47	772	81	804	1	Teleporter	Stygian Dragon Lair 3 (T3)
 5	53	750	79	744	1	Teleporter	Stygian Dragon Lair 3 (T4)
-5	700	3448	700	3741	1	Highway	Royal City <-> South Highway
-5	700	3741	1029	3740	1	Highway	South <-> SE Highway
-5	1029	3740	1032	3656	1	Highway	SE Highway Link
-5	1032	3656	1050	3336	1	Highway	East Highway South->Mid
-5	1050	3336	1050	3059	1	Highway	East Highway Mid->North
-5	1050	3059	564	3059	1	Highway	North Highway East->West
-5	564	3059	563	3448	1	Highway	West Highway North->South
-5	563	3448	700	3448	1	Highway	West Highway -> Royal City
+5	700	3448	700	3741	1	Highway	[Gargoyle Flight] Royal City <-> South Highway
+5	700	3741	1029	3740	1	Highway	[Gargoyle Flight] South <-> SE Highway
+5	1029	3740	1032	3656	1	Highway	[Gargoyle Flight] SE Highway Link
+5	1032	3656	1050	3336	1	Highway	[Gargoyle Flight] East Highway South->Mid
+5	1050	3336	1050	3059	1	Highway	[Gargoyle Flight] East Highway Mid->North
+5	1050	3059	564	3059	1	Highway	[Gargoyle Flight] North Highway East->West
+5	564	3059	563	3448	1	Highway	[Gargoyle Flight] West Highway North->South
+5	563	3448	700	3448	1	Highway	[Gargoyle Flight] West Highway -> Royal City
 5	561	3236	574	3212	1	Highway	Ter Mur Gargoyle Passage 1
 5	710	3160	722	3117	1	Highway	Ter Mur Gargoyle Passage 2
 5	970	3134	1020	3090	1	Highway	Ter Mur Gargoyle Passage 3
 5	644	3856	593	3846	1	Teleporter	Ter Mur <-> Athenaeum Isle
 5	1018	2913	1049	2937	1	Teleporter	Ter Mur <-> NW Area
-5	719	1863	335	1855	1	EodonHub	Eodon Hub <-> Jukari Tribe
-5	719	1863	386	1675	1	EodonHub	Eodon Hub <-> Kurak Tribe
-5	719	1863	480	1455	1	EodonHub	Eodon Hub <-> Barako Tribe
-5	719	1863	915	1865	1	EodonHub	Eodon Hub <-> Barrab Tribe
-5	719	1863	1012	2095	1	EodonHub	Eodon Hub <-> Urali Tribe
-5	719	1863	560	2135	1	EodonHub	Eodon Hub <-> Sakkhra Tribe
 2	228	1333	314	1328	1	Stairs	Cave Passage
 2	1516	880	1363	1105	1	Teleporter	Reg Nax <-> Reg Volom
 2	1038	584	1787	65	1	Entrance	Meer Catacombs
